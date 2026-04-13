@@ -1,0 +1,229 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Hey there",
+        "Hello there",
+        "Hi bot",
+        "Good afternoon",
+        "Yo",
+        "Anyone there?",
+        "Can you help me?",
+        "Need some help",
+        "I need help",
+        "Hi support"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I help you with?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you",
+        "Goodbye",
+        "Talk to you later",
+        "Catch you later",
+        "See you later",
+        "Bye bye",
+        "I am leaving",
+        "That is all",
+        "Thanks bye",
+        "Done bye"
+      ],
+      "responses": [
+        "Goodbye!",
+        "See you later!",
+        "Have a great day!"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "Where is my order?",
+        "Track my package",
+        "Order status",
+        "Has my order shipped?",
+        "Can you track my order?",
+        "I want to track my order",
+        "Track order",
+        "Where is my package?",
+        "When will my order arrive?",
+        "Has my package been delivered?",
+        "Show me my order status",
+        "Order tracking",
+        "Track delivery",
+        "Can I know my order status?",
+        "Where has my shipment reached?",
+        "Order update",
+        "Shipment tracking",
+        "My order has not arrived yet",
+        "Order not delivered",
+        "Package status",
+        "Where is my shipment",
+        "Can I check my delivery status?"
+      ],
+      "responses": [
+        "You can track your order from the Orders section in your account.",
+        "Please check the tracking link sent to your email."
+      ]
+    },
+    {
+      "tag": "returns",
+      "patterns": [
+        "How do I return an item?",
+        "Return policy",
+        "I want to return a shirt",
+        "Can I exchange a product?",
+        "I want to return my order",
+        "How can I return this product?",
+        "Return item",
+        "I need a refund",
+        "Can I send this back?",
+        "How to return product",
+        "Refund process",
+        "I want to exchange this item",
+        "How do I exchange an item?",
+        "Exchange policy",
+        "Can I get my money back?",
+        "I want to return this",
+        "Return my order",
+        "Product return help",
+        "Can I replace this item?",
+        "What is your return process?",
+        "How to request a return?",
+        "How can I get a refund?"
+      ],
+      "responses": [
+        "You can initiate a return within 7 days from your Orders page.",
+        "Returns and exchanges can be requested from your account dashboard."
+      ]
+    },
+    {
+      "tag": "delivery",
+      "patterns": [
+        "How long does delivery take?",
+        "Delivery time",
+        "When will my order arrive?",
+        "Shipping duration",
+        "How much time for delivery?",
+        "Expected delivery date",
+        "How many days for delivery?",
+        "When can I expect my order?",
+        "Delivery estimate",
+        "How long will shipping take?",
+        "Tell me delivery time",
+        "How soon will it arrive?",
+        "Order delivery time",
+        "Delivery details",
+        "How long does shipping take?",
+        "Time taken for delivery",
+        "By when will my order come?",
+        "Estimated arrival time",
+        "When will I receive my order?",
+        "How many business days for shipping?"
+      ],
+      "responses": [
+        "Standard delivery usually takes 3 to 5 business days.",
+        "Delivery timelines depend on location, but usually take a few working days."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "What payment methods do you accept?",
+        "Can I pay with UPI?",
+        "Payment options",
+        "Do you accept cards?",
+        "How can I pay?",
+        "Available payment methods",
+        "What are the payment modes?",
+        "Can I use net banking?",
+        "Do you accept debit card?",
+        "Do you accept credit card?",
+        "Can I use a card to pay?",
+        "How to make payment?",
+        "Do you support UPI?",
+        "Can I pay online?",
+        "Payment methods",
+        "Ways to pay",
+        "Can I use online payment?",
+        "What payment options are available?",
+        "Do you take cash on delivery?",
+        "Can I pay using phonepe or gpay?"
+      ],
+      "responses": [
+        "We support UPI, debit cards, credit cards, and net banking.",
+        "You can pay using common online payment methods including UPI and cards."
+      ]
+    },
+    {
+      "tag": "product_availability",
+      "patterns": [
+        "Do you have this in blue?",
+        "Is this shirt available in medium?",
+        "Stock availability",
+        "Is this item in stock?",
+        "Is this available in my size?",
+        "Do you have size large?",
+        "Is this product available?",
+        "Can I get this in black?",
+        "Do you have this color available?",
+        "What sizes are available?",
+        "Is medium size available?",
+        "Can I buy this right now?",
+        "Is this out of stock?",
+        "Do you still have this item?",
+        "Check stock",
+        "Check size availability",
+        "Check color availability",
+        "Available sizes",
+        "Available colors",
+        "Can I get this in red?",
+        "Is this t shirt available in xl?",
+        "Do you have this product in stock?"
+      ],
+      "responses": [
+        "Please check the product page for available sizes and colors.",
+        "Current stock availability is shown on the product page."
+      ]
+    },
+    {
+      "tag": "account_help",
+      "patterns": [
+        "I forgot my password",
+        "Login issue",
+        "Cannot access my account",
+        "Help with account",
+        "I cannot log in",
+        "Password reset",
+        "How do I reset my password?",
+        "My account is locked",
+        "Unable to sign in",
+        "Login problem",
+        "I forgot my login password",
+        "Please help me access my account",
+        "Account recovery",
+        "How do I recover my account?",
+        "I cannot sign into my account",
+        "Need help with login",
+        "My password is not working",
+        "I need account support",
+        "I cannot open my profile",
+        "How to recover my password?"
+      ],
+      "responses": [
+        "You can reset your password using the Forgot Password option.",
+        "Please use the account recovery option on the login page."
+      ]
+    }
+  ]
+}
